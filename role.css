@@ -1,0 +1,42 @@
+body {
+    background: url("biru.jpg");
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: #66b2ff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a.active {
+    border-bottom: 2px solid #66b2ff;
+}
+
+.role-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+
+.box {
+    width: 400px;
+    height: 400px;
+    background: #132c5c;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.box h3 {
+    background: #1c3d7a;
+    padding: 10px;
+}
